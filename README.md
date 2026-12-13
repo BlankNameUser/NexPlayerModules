@@ -2,7 +2,7 @@
 
 Official signed `.nx` modules for NexPlayer phone. Modules install
 inside the app from the Modules section, or by opening the `.nx`
-file with NexPlayer. Phone only — modules do not run on TV.
+file with NexPlayer.
 
 ## Modules
 
@@ -33,5 +33,4 @@ guide with permissions, slots and limits.
 
 ## Host
 
-[NexPlayer](https://github.com/BlankNameUser/NexPlayer) — phone player.
-[NexPlayer TV](https://github.com/BlankNameUser/NexPlayerTV) — TV player, no modules.
+[NexPlayer](https://github.com/BlankNameUser/NexPlayer) — the host player.
